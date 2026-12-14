@@ -1,0 +1,9 @@
+[
+  {"type": "String", "value": "0x84c6a2e6765E88427c41bB38C82a78b570e24709"},
+  {"type": "String", "value": "0x000000000000000000000002162fc1b83f629aba"},
+  {"type": "String", "value": "0x000000000000000000000002b4c7594cb1b9e654"},
+  {"type": "String", "value": "<NEW_OWNER: EVM Safe, not a COA>"},
+  {"type": "String", "value": "<NEW_ROYALTY_RECEIVER: EVM Safe or treasury, not a COA>"},
+  {"type": "UInt128", "value": "500"},
+  {"type": "String", "value": "<TREASURY: EVM account that receives the FLOW, not a COA>"}
+]
